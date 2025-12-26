@@ -1,0 +1,2 @@
+# Stock-Market-Course-for-Equity-and-Share-Trading
+For beginners in India looking to start their investment journey, identifying safe stocks to invest in is a crucial first step, and combining this knowledge with a Stock Market Course for Equity and Share Trading can dramatically improve your understanding and confidence. Safe stocks typically include well-established companies with consistent earn
